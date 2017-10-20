@@ -1,12 +1,13 @@
-Welcome to the EntityFrameworkCoreDemo wiki!
+# Welcome to the EntityFrameworkCoreDemo wiki!
 
-Prerequisite:
+## Prerequisite:
 * Visual Studio 2017 
 * .NET Core 2.0
-* SQL-Server with LocalDB named "mssqllocaldb", otherwise you have to modify the connection string in all DbContext-files.
+* SQL-Server with LocalDB named "**mssqllocaldb**", otherwise you have to **_modify_** the connection string _**in all DbContext-files**_.
 
+## Build
 Open the solution file and everything should out-of-the-box working. 
 Build and start the application.
 
-Note:
+## Notes
 Some examples are commented.
